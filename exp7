@@ -1,0 +1,53 @@
+EXPERIMENT 7 – AUTOMATED BUILD-ON-PUSH USING GITHUB ACTIONS
+
+Step 1: Navigate to Experiment 7 directory
+
+cd ~/Devops/Experiment7
+
+Step 2: Create Dockerfile
+
+nano Dockerfile
+
+Step 3: Configure Git username
+
+git config --global user.name "YOUR_GITHUB_USERNAME"
+
+Step 4: Configure Git email
+
+git config --global user.email "YOUR_GITHUB_EMAIL"
+
+Step 5: Initialize Git repository
+
+git init
+
+Step 6: Add project files
+
+git add .
+
+Step 7: Commit changes
+
+git commit -m "Initial commit"
+
+Step 8: Create GitHub repository
+
+Create a new repository named "Experiment7" on GitHub.
+
+Step 9: Connect local repository to GitHub
+
+git remote add origin https://github.com/USERNAME/Experiment7.git
+
+Replace "USERNAME" with your GitHub username.
+
+Step 10: Rename branch to main
+
+git branch -M main
+
+Step 11: Push project to GitHub
+
+git push -u origin main
+
+Step 12: Verify GitHub Actions
+
+Open your GitHub repository.
+
+Click Actions and check the workflow execution status.
