@@ -37,7 +37,7 @@ COPY app.py .
 EXPOSE 5000
 CMD ["python", "app.py"]
 
-Step 5: Verify files
+Step 5: Verify docker files
 
 ls
 
@@ -68,3 +68,16 @@ docker stop webapp-container
 Step 12: Remove container (if required)
 
 docker rm webapp-container
+
+
+
+
+for Exp5 
+step 6. Build the first version of docker image
+docker build -t webapp:v1 .
+step 7. create second version tag
+docker tag webapp:v1 webapp:v2
+step 8. Assign the Latest Tag
+docker tag webapp:v1 webapp:latest
+step 9. Display all Docker Images versions 
+docker images
