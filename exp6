@@ -1,0 +1,49 @@
+EXPERIMENT 6 – DOCKER COMPOSE
+
+Step 1: Navigate to Experiment 6 directory
+
+cd ~/Devops/Exp6
+
+Step 2: Create application file
+
+nano app.py
+
+Step 3: Create requirements file
+
+nano requirements.txt
+
+Step 4: Create Dockerfile
+
+nano Dockerfile
+
+Step 5: Create Docker Compose file
+
+nano docker-compose.yml
+
+Step 6: Verify project files
+
+ls
+
+Step 7: Build and start containers
+
+docker compose up -d
+
+Step 8: Verify running containers
+
+docker compose ps
+
+Step 9: Test web application
+
+curl http://localhost:5000
+
+Step 10: View container logs
+
+docker compose logs
+
+Step 11: Stop containers
+
+docker compose down
+
+Step 12: Remove containers and database volume (optional)
+
+docker compose down -v
