@@ -1,0 +1,81 @@
+# 1. Create directory
+mkdir ~/git01
+cd ~/git01
+
+# 2. Configure Git
+git config --global user.name "khushibora"
+git config --global user.email "your-email@gmail.com"
+
+# 3. Initialize repository
+git init -b main
+
+# 4. Create README file
+nano README.md
+
+# 5. Check status
+git status
+
+# 6. Add and commit README
+git add README.md
+git commit -m "Initial commit"
+
+# 7. Create develop branch
+git switch -c develop
+
+# 8. Create feature branch
+git switch -c feature
+
+# 9. Display branches
+git branch
+
+# 10. Switch to develop
+git switch develop
+
+# 11. Merge feature (initially no changes)
+git merge --no-ff feature
+
+# 12. Switch to feature
+git switch feature
+
+# 13. Create feature file
+nano f.txt
+
+# 14. Add and commit feature file
+git add f.txt
+git commit -m "ADD F1"
+
+# 15. Switch to develop
+git switch develop
+
+# 16. Merge feature into develop
+git merge --no-ff feature -m "Merge"
+
+# 17. Switch to main
+git switch main
+
+# 18. Merge develop into main
+git merge --no-ff develop -m "Merge develop into main"
+
+# 19. View commit history
+git log --oneline --graph --all
+
+# 20. Connect GitHub repository
+git remote add origin https://github.com/khushibora/exp01.git
+
+# 21. Verify remote
+git remote -v
+
+# 22. Push main
+git push -u origin main
+
+# 23. Push develop
+git push -u origin develop
+
+# 24. Push feature
+git push -u origin feature
+
+# 25. Verify all branches
+git branch -a
+
+# 26. Check final status
+git status
