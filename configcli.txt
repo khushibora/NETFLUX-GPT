@@ -1,39 +1,77 @@
-# 1. Configure Git username and email
+
+# 1. Check Git version
+git --version
+
+# 2. Configure Git username and email
 git config --global user.name "khushibora"
 git config --global user.email "borakhushi1@gmail.com"
 
-# 2. Verify Git configuration
+# 3. Verify Git configuration
 git config --global --list
 
-# 3. Create Git aliases
-git config --global alias.st status
-git config --global alias.co checkout
-git config --global alias.cm commit
-git config --global alias.lg "log --oneline --graph --all"
+# 4. Create project directory
+mkdir git-practice
+cd git-practice
 
-# 4. Verify aliases
-git config --global --get-regexp alias
+# 5. Initialize Git repository
+git init
 
-# 5. Login to GitHub
+# 6. Create project files
+echo "# Git Practice" > README.md
+echo "Learning Git" > Push.txt
+
+# 7. Check repository status
+git status
+
+# 8. Add files to staging area
+git add .
+
+# 9. Commit changes
+git commit -m "Initial commit"
+
+# 10. Rename branch to main
+git branch -M main
+
+# 11. Authenticate with GitHub
 gh auth login
 
-# Select:
-# GitHub.com
-# Login with a web browser
-# HTTPS
-# Complete browser authentication
+# 12. Create GitHub repository and push files
+gh repo create git-practice --private --source=. --remote=origin --push
 
-# 6. Configure GitHub authentication
-gh auth setup-git
+# 13. Check connected GitHub repository
+git remote -v
 
-# 7. Configure Nano as default editor
-gh config set editor nano
+# 14. Configure pull strategy (merge)
+git config --global pull.rebase false
 
-# 8. Verify GitHub authentication
-gh auth status
+# 15. Configure automatic upstream tracking
+git config --global push.autoSetupRemote true
 
-# 9. Verify editor configuration
-gh config get editor
+# 16. Create a new file
+echo "Testing Git Push" > Push2.txt
 
-# 10. Final configuration check
-git config --global --list
+# 17. Stage and commit new changes
+git add .
+git commit -m "Added Push2 file"
+
+# 18. Push local changes to GitHub
+git push
+
+# 19. Fetch remote changes without merging
+git fetch origin
+
+# 20. Pull and merge changes from GitHub
+git pull origin main
+
+# 21. Check downloaded files
+ls
+
+# 22. Check repository status
+git status
+
+# 23. Check branch and upstream tracking
+git branch -vv
+
+# 24. Check commit history
+git log --oneline
+
