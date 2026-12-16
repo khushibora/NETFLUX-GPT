@@ -1,0 +1,39 @@
+# 1. Configure Git username and email
+git config --global user.name "khushibora"
+git config --global user.email "borakhushi1@gmail.com"
+
+# 2. Verify Git configuration
+git config --global --list
+
+# 3. Create Git aliases
+git config --global alias.st status
+git config --global alias.co checkout
+git config --global alias.cm commit
+git config --global alias.lg "log --oneline --graph --all"
+
+# 4. Verify aliases
+git config --global --get-regexp alias
+
+# 5. Login to GitHub
+gh auth login
+
+# Select:
+# GitHub.com
+# Login with a web browser
+# HTTPS
+# Complete browser authentication
+
+# 6. Configure GitHub authentication
+gh auth setup-git
+
+# 7. Configure Nano as default editor
+gh config set editor nano
+
+# 8. Verify GitHub authentication
+gh auth status
+
+# 9. Verify editor configuration
+gh config get editor
+
+# 10. Final configuration check
+git config --global --list
